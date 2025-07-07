@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <title>Tableau Argent/Dépenses</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>Tableau Argent / Dépenses</h1>
+  <table>
+    <thead>
+      <tr>
+        <th>Provenance</th>
+        <th>Argent</th>
+        <th>Raison</th>
+        <th>Dépenses</th>
+      </tr>
+    </thead>
+    <tbody id="table-body"></tbody>
+    <tfoot>
+      <tr>
+        <td></td><td id="total-argent">Total : 0</td>
+        <td></td><td id="total-depenses">Total : 0</td>
+      </tr>
+    </tfoot>
+  </table>
+  <button onclick="addRow()">Ajouter une ligne</button>
+  <button onclick="saveTable()">Enregistrer</button>
+  <script src="script.js"></script>
+</body>
+</html>
