@@ -43,6 +43,20 @@ def load():
     conn.close()
     return jsonify({'rows': rows})
 
+@app.route('/api/payments', methods=['POST'])
+def payments():
+    data = request.json
+    phone = data.get('phone')
+    if not phone:
+        return jsonify({'status': 'error', 'message': 'Phone number not provided'}), 400
+
+    print(f"Received payment for phone number: {phone}")
+
+    # Here you could add code to save the payment to the database
+    # For now, we just return a success message
+
+    return jsonify({'status': 'success', 'message': f'Payment for {phone} processed'})
+
 if __name__ == '__main__':
     port = int(os.environ.get('PORT', 5000))
     app.run(host='0.0.0.0', port=port)
