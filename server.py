@@ -52,9 +52,6 @@ def payments():
 
     print(f"Received payment for phone number: {phone}")
 
-    # Here you could add code to save the payment to the database
-    # For now, we just return a success message
-
     return jsonify({'status': 'success', 'message': f'Payment for {phone} processed'})
 
 if __name__ == '__main__':
